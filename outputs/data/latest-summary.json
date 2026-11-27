@@ -1,27 +1,28 @@
 {
-  "date": "2026-11-26",
-  "title": "AI Content Radar - 2026-11-26",
-  "headline": "把 Agent 的成本、语言与责任边界一起纳入设计",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-11-26.html",
+  "date": "2026-11-27",
+  "title": "AI Content Radar - 2026-11-27",
+  "headline": "多 Agent 先定义协作，再谈规模",
+  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-11-27.html",
   "top_items": [
     {
-      "title": "Copilot code review billing will default to the organization",
       "score": 94,
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
-      "source": "GitHub"
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "url": "https://huggingface.co/blog/agents-course/unit4/multi-agent-systems",
+      "source": "Hugging Face"
     },
     {
-      "title": "An Indic Voice Agent with CUGA",
       "score": 92,
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "IBM Research / Hugging Face"
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-3-5-parse",
+      "source": "NVIDIA / Hugging Face"
     },
     {
-      "title": "Where scientists draw the line on AI agents",
       "score": 90,
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "Ai2 / Hugging Face"
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/amd/llama-cpp-benchmark-dashboard",
+      "source": "AMD / Hugging Face"
     }
   ],
-  "x_status": "x_fetch_no_cache"
+  "x_status": "python_runtime_not_found"
 }
+
