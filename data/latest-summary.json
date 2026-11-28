@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-18",
-  "title": "AI Content Radar - 2026-11-18",
-  "headline": "让 agent 的每次升级，都能通过真实任务的回归与安全验收",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-11-18.html",
-  "top_items": [
-    {
-      "title": "GPT-6.2 Astra and Sol",
-      "score": 96,
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
-    },
-    {
-      "title": "GitHub Copilot Evals public preview",
-      "score": 93,
-      "source": "GitHub",
-      "url": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/"
-    }
-  ],
-  "x_status": "python_runtime_not_found"
+    "date":  "2026-11-28",
+    "title":  "AI Content Radar - 2026-11-28",
+    "headline":  "把生成式视频的速度与可复现性一起交付",
+    "report_url":  "https://luoluozi996.github.io/ai-radar/daily/2026-11-28.html",
+    "top_items":  [
+                      {
+                          "url":  "https://huggingface.co/blog/video-trainium3",
+                          "title":  "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+                          "score":  95,
+                          "source":  "Hugging Face"
+                      },
+                      {
+                          "url":  "https://huggingface.co/blog/FINAL-Bench/ai-model-market-daily-reading-ai-models-like-a-sto",
+                          "title":  "AI Model Market Daily: Reading AI Models Like a Stock Market Board",
+                          "score":  87,
+                          "source":  "VIDRAFT_LAB / Hugging Face"
+                      }
+                  ],
+    "x_status":  "python_runtime_not_found"
 }
