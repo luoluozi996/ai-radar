@@ -1,1407 +1,1846 @@
-[
-  {
-    "date": "2026-11-27",
-    "title": "多 Agent 先定义协作，再谈规模",
-    "url": "daily/2026-11-27.html"
-  },
-  {
-    "date": "2026-11-26",
-    "title": "把 Agent 的成本、语言与责任边界一起纳入设计",
-    "url": "daily/2026-11-26.html"
-  },
-  {
-    "date": "2026-11-24",
-    "title": "能力上线之后，先把评测、权限与误报反馈接起来",
-    "url": "daily/2026-11-24.html"
-  },
-  {
-    "generated_at": "2026-11-18",
-    "reports": [
-      {
-        "date": "2026-11-18",
-        "title": "AI Content Radar",
-        "summary": "GPT-6.2 Astra / Sol 与 Copilot Evals、代码审查更新：把 agent 变更纳入真实任务回归、安全检查和人工升级路径。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "url": "../daily/2026-11-18.html",
-            "tags": "daily agent-evals",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-11-18.html",
-            "tags": "copilot evals",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-11-18.html",
-            "tags": "code-review security",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-11-18.html",
-            "tags": "gpt-6.2 safety",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-11-18.html",
-            "tags": "governance evaluation",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-10",
-        "title": "AI Content Radar",
-        "summary": "日语金融合成 persona 数据集发布：把模拟数据也纳入偏差、合规与真实世界验证。X 抓取状态：x_fetch_no_cache。",
-        "sections": [
-          {
-            "url": "../daily/2026-11-10.html",
-            "tags": "daily synthetic-data",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-11-10.html",
-            "tags": "japan personas",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-11-10.html",
-            "tags": "privacy evaluation",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-11-10.html",
-            "tags": "evidence model-cards",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-11-10.html",
-            "tags": "governance fairness",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-02",
-        "title": "AI Content Radar",
-        "summary": "Agent 记忆与持续改进需放入可删除、可审查的工程边界；近 24 小时无新增高可信项目或模型。X 抓取状态：x_fetch_no_cache。",
-        "sections": [
-          {
-            "url": "../daily/2026-11-02.html",
-            "label": "Daily",
-            "tags": "daily memory"
-          },
-          {
-            "url": "../projects/2026-11-02.html",
-            "label": "Projects",
-            "tags": "verification tools"
-          },
-          {
-            "url": "../news/2026-11-02.html",
-            "label": "Events",
-            "tags": "copilot memory"
-          },
-          {
-            "url": "../models/2026-11-02.html",
-            "label": "Models",
-            "tags": "evaluation evidence"
-          },
-          {
-            "url": "../voices/2026-11-02.html",
-            "label": "Voices",
-            "tags": "governance context"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-29",
-        "title": "AI Content Radar",
-        "summary": "Agentic Workflows GA、Replica 开源与 LFM3 发布：将 agent 和模型试验纳入权限、验证与基准闭环。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "url": "../daily/2026-10-29.html",
-            "label": "Daily",
-            "tags": "daily governance"
-          },
-          {
-            "url": "../projects/2026-10-29.html",
-            "label": "Projects",
-            "tags": "replica prototyping"
-          },
-          {
-            "url": "../news/2026-10-29.html",
-            "label": "Events",
-            "tags": "agentic-workflows github-actions"
-          },
-          {
-            "url": "../models/2026-10-29.html",
-            "label": "Models",
-            "tags": "lfm3 multimodal"
-          },
-          {
-            "url": "../voices/2026-10-29.html",
-            "label": "Voices",
-            "tags": "evaluation permissions"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-20",
-        "title": "AI Content Radar",
-        "summary": "TorchNeuron 公测与 Copilot 模型退役：将硬件后端和模型 ID 作为可验证依赖管理。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "tags": "daily reproducibility",
-            "label": "Daily",
-            "url": "../daily/2026-10-20.html"
-          },
-          {
-            "tags": "torchneuron trainium",
-            "label": "Projects",
-            "url": "../projects/2026-10-20.html"
-          },
-          {
-            "tags": "copilot deprecation",
-            "label": "Events",
-            "url": "../news/2026-10-20.html"
-          },
-          {
-            "tags": "backend evaluation",
-            "label": "Models",
-            "url": "../models/2026-10-20.html"
-          },
-          {
-            "tags": "migration governance",
-            "label": "Voices",
-            "url": "../voices/2026-10-20.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-18",
-        "title": "AI Content Radar",
-        "summary": "Indic 预训练数据与 Copilot 模型迁移：以来源追溯和可重复验收管理 AI 依赖。X 抓取状态：x_fetch_no_cache。",
-        "sections": [
-          {
-            "tags": "daily governance",
-            "label": "Daily",
-            "url": "../daily/2026-10-18.html"
-          },
-          {
-            "tags": "dataset multilingual",
-            "label": "Projects",
-            "url": "../projects/2026-10-18.html"
-          },
-          {
-            "tags": "copilot deprecation",
-            "label": "Events",
-            "url": "../news/2026-10-18.html"
-          },
-          {
-            "tags": "pretraining evaluation",
-            "label": "Models",
-            "url": "../models/2026-10-18.html"
-          },
-          {
-            "tags": "migration audit",
-            "label": "Voices",
-            "url": "../voices/2026-10-18.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-17",
-        "title": "AI Content Radar",
-        "summary": "许可证合规 GA 与 Tokenizers 可复现实验：先把 agent 依赖选择和性能基线纳入审查。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "tags": "daily governance",
-            "label": "Daily",
-            "url": "../daily/2026-10-17.html"
-          },
-          {
-            "tags": "tokenizers benchmark",
-            "label": "Projects",
-            "url": "../projects/2026-10-17.html"
-          },
-          {
-            "tags": "license policy",
-            "label": "Events",
-            "url": "../news/2026-10-17.html"
-          },
-          {
-            "tags": "evaluation tokenization",
-            "label": "Models",
-            "url": "../models/2026-10-17.html"
-          },
-          {
-            "tags": "agents audit",
-            "label": "Voices",
-            "url": "../voices/2026-10-17.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-16",
-        "title": "AI Content Radar",
-        "summary": "AI Scan 与 agentic autofix GA；修复能力应与验证、预算和人工合并一起度量。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "tags": "daily security",
-            "url": "../daily/2026-10-16.html",
-            "label": "Daily"
-          },
-          {
-            "tags": "ai-scan codeql",
-            "url": "../projects/2026-10-16.html",
-            "label": "Projects"
-          },
-          {
-            "tags": "agentic-autofix governance",
-            "url": "../news/2026-10-16.html",
-            "label": "Events"
-          },
-          {
-            "tags": "indic data-provenance",
-            "url": "../models/2026-10-16.html",
-            "label": "Models"
-          },
-          {
-            "tags": "review budget",
-            "url": "../voices/2026-10-16.html",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-15",
-        "title": "AI Content Radar",
-        "summary": "Copilot 新模型的策略化上线与 HiRO-ACEv2 的适用域验证。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "label": "Daily",
-            "tags": "daily evaluation",
-            "url": "../daily/2026-10-15.html"
-          },
-          {
-            "label": "Projects",
-            "tags": "copilot model-routing",
-            "url": "../projects/2026-10-15.html"
-          },
-          {
-            "label": "Events",
-            "tags": "governance policy",
-            "url": "../news/2026-10-15.html"
-          },
-          {
-            "label": "Models",
-            "tags": "scientific-ai evaluation",
-            "url": "../models/2026-10-15.html"
-          },
-          {
-            "label": "Voices",
-            "tags": "reproducibility rollbacks",
-            "url": "../voices/2026-10-15.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-14",
-        "title": "AI Content Radar",
-        "summary": "Gemini 4 Argon 进入 Copilot；LFM2.5-24B-A2B 提供端侧私有 agent 信号。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "url": "../daily/2026-10-14.html",
-            "label": "Daily",
-            "tags": "daily model-routing"
-          },
-          {
-            "url": "../projects/2026-10-14.html",
-            "label": "Projects",
-            "tags": "copilot edge-agent"
-          },
-          {
-            "url": "../news/2026-10-14.html",
-            "label": "Events",
-            "tags": "enterprise policy"
-          },
-          {
-            "url": "../models/2026-10-14.html",
-            "label": "Models",
-            "tags": "lfm evaluation"
-          },
-          {
-            "url": "../voices/2026-10-14.html",
-            "label": "Voices",
-            "tags": "governance rollbacks"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-12",
-        "title": "AI Content Radar",
-        "summary": "默认模型与 MCP 启动进入 IDE 管理面；10 月 19 日模型迁移需完成回归。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "url": "../daily/2026-10-12.html",
-            "tags": "daily governance",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-10-12.html",
-            "tags": "mcp secret-protection",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-10-12.html",
-            "tags": "copilot migration",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-10-12.html",
-            "tags": "model-routing evaluation",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-10-12.html",
-            "tags": "governance vram",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-09",
-        "title": "AI Content Radar",
-        "summary": "OpenAI 披露虚假前台行动；本期未确认高可信新模型，保留仓库安全与评测核验路径。X 抓取状态：x_fetch_no_cache。",
-        "sections": [
-          {
-            "url": "../daily/2026-10-09.html",
-            "tags": "daily safety",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-10-09.html",
-            "tags": "secret-scanning agent",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-10-09.html",
-            "tags": "trust-safety provenance",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-10-09.html",
-            "tags": "model-cards evaluation",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-10-09.html",
-            "tags": "governance workflow",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-10-08",
-        "title": "AI Content Radar",
-        "summary": "近 24 小时未确认高可信一手新增；保留工具、模型卡与升级基线的核验路径。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-10-08.html",
-            "tags": "daily verification"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-10-08.html",
-            "tags": "copilot local-ai"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-10-08.html",
-            "tags": "evidence governance"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-10-08.html",
-            "tags": "model-cards evaluation"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-10-08.html",
-            "tags": "evidence methodology"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-23",
-        "title": "AI Content Radar",
-        "summary": "Opus 5.5 上线，本地 GGUF 进入 Transformers 工作流；模型升级和代理链路都应验证。X 抓取状态：x_fetch_no_cache。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-09-23.html",
-            "tags": "daily evaluation"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-09-23.html",
-            "tags": "transformers local-ai"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-09-23.html",
-            "tags": "claude governance"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-09-23.html",
-            "tags": "opus benchmarking"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-09-23.html",
-            "tags": "security supply-chain"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-22",
-        "title": "AI Content Radar",
-        "summary": "Copilot 的策略和审查默认值将在 9 月 28 日迎来变更窗口；agent 环境需分层复现。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "tags": "daily governance",
-            "label": "Daily",
-            "url": "../daily/2026-09-22.html"
-          },
-          {
-            "tags": "code-review workflow",
-            "label": "Projects",
-            "url": "../projects/2026-09-22.html"
-          },
-          {
-            "tags": "copilot policy",
-            "label": "Events",
-            "url": "../news/2026-09-22.html"
-          },
-          {
-            "tags": "agents reproducibility",
-            "label": "Models",
-            "url": "../models/2026-09-22.html"
-          },
-          {
-            "tags": "observability governance",
-            "label": "Voices",
-            "url": "../voices/2026-09-22.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-21",
-        "title": "AI Content Radar",
-        "summary": "Copilot 模型迁移有明确日期；数据库 agent 的失败需要分清模型、工具与环境。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-21.html",
-            "tags": "daily migration",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-09-21.html",
-            "tags": "workflow evaluation",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-09-21.html",
-            "tags": "migration copilot",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-09-21.html",
-            "tags": "agents reproducibility",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-09-21.html",
-            "tags": "observability accountability",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-20",
-        "title": "AI Content Radar",
-        "summary": "Copilot 审查进度与处理理由可追溯；本期无新基础模型，以研究自动化与治理信号作补充。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "label": "Daily",
-            "tags": "daily review",
-            "url": "../daily/2026-09-20.html"
-          },
-          {
-            "label": "Projects",
-            "tags": "review workflow",
-            "url": "../projects/2026-09-20.html"
-          },
-          {
-            "label": "Events",
-            "tags": "governance review",
-            "url": "../news/2026-09-20.html"
-          },
-          {
-            "label": "Models",
-            "tags": "research evaluation",
-            "url": "../models/2026-09-20.html"
-          },
-          {
-            "label": "Voices",
-            "tags": "governance accountability",
-            "url": "../voices/2026-09-20.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-19",
-        "title": "AI Content Radar",
-        "summary": "Copilot 审查进度可追溯，Sentry 进入修复画布；模型迁移需在 10 月 19 日前验证。X 抓取状态：python_runtime_not_found。",
-        "sections": [
-          {
-            "label": "Daily",
-            "tags": "daily review",
-            "url": "../daily/2026-09-19.html"
-          },
-          {
-            "label": "Projects",
-            "tags": "sentry tools",
-            "url": "../projects/2026-09-19.html"
-          },
-          {
-            "label": "Events",
-            "tags": "review migration",
-            "url": "../news/2026-09-19.html"
-          },
-          {
-            "label": "Models",
-            "tags": "model-lifecycle migration",
-            "url": "../models/2026-09-19.html"
-          },
-          {
-            "label": "Voices",
-            "tags": "governance traceability",
-            "url": "../voices/2026-09-19.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-17",
-        "title": "AI Content Radar",
-        "summary": "AI Scan 扩展覆盖，Copilot 预算申请正式可用；X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "tags": "daily governance",
-            "url": "../daily/2026-09-17.html",
-            "label": "Daily"
-          },
-          {
-            "tags": "budget operations",
-            "url": "../projects/2026-09-17.html",
-            "label": "Projects"
-          },
-          {
-            "tags": "security ai-scan",
-            "url": "../news/2026-09-17.html",
-            "label": "Events"
-          },
-          {
-            "tags": "safety reporting",
-            "url": "../models/2026-09-17.html",
-            "label": "Models"
-          },
-          {
-            "tags": "reliability evaluation",
-            "url": "../voices/2026-09-17.html",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-16",
-        "title": "AI Content Radar",
-        "summary": "AI 协助建立仓库治理分类；X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-09-16.html",
-            "tags": "daily governance"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-09-16.html",
-            "tags": "governance metadata"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-09-16.html",
-            "tags": "rulesets review"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-09-16.html",
-            "tags": "evaluation classification"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-09-16.html",
-            "tags": "evidence governance"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-15",
-        "title": "AI Content Radar",
-        "summary": "自动选模的成本、质量与延迟取舍；X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-09-15.html",
-            "tags": "daily routing"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-09-15.html",
-            "tags": "routing cost"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-09-15.html",
-            "tags": "governance configuration"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-09-15.html",
-            "tags": "evaluation routing"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-09-15.html",
-            "tags": "evidence accountability"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-14",
-        "title": "AI Content Radar",
-        "summary": "自动解决审查评论与可控 agent 自动化；X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-14.html",
-            "tags": "daily automation",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-09-14.html",
-            "tags": "routing agents",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-09-14.html",
-            "tags": "review governance",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-09-14.html",
-            "tags": "timeseries evaluation",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-09-14.html",
-            "tags": "automation accountability",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-13",
-        "title": "AI Content Radar",
-        "summary": "定时 agent、实验性路由与企业沙箱；X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "tags": "daily automation",
-            "url": "../daily/2026-09-13.html",
-            "label": "Daily"
-          },
-          {
-            "tags": "routing agents",
-            "url": "../projects/2026-09-13.html",
-            "label": "Projects"
-          },
-          {
-            "tags": "governance sandbox",
-            "url": "../news/2026-09-13.html",
-            "label": "Events"
-          },
-          {
-            "tags": "evaluation sandbox",
-            "url": "../models/2026-09-13.html",
-            "label": "Models"
-          },
-          {
-            "tags": "automation governance",
-            "url": "../voices/2026-09-13.html",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-12",
-        "title": "AI Content Radar",
-        "summary": "Agents API、模型退役迁移与环境分层评测；X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-09-12.html",
-            "tags": "daily agents"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-09-12.html",
-            "tags": "sdk agents"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-09-12.html",
-            "tags": "models migration"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-09-12.html",
-            "tags": "evaluation sandbox"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-09-12.html",
-            "tags": "evaluation governance"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-11",
-        "title": "AI Content Radar",
-        "summary": "企业托管 agent 权限与密钥到期控制；X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "tags": "daily governance",
-            "label": "Daily",
-            "url": "../daily/2026-09-11.html"
-          },
-          {
-            "tags": "agent permissions",
-            "label": "Projects",
-            "url": "../projects/2026-09-11.html"
-          },
-          {
-            "tags": "governance audit",
-            "label": "Events",
-            "url": "../news/2026-09-11.html"
-          },
-          {
-            "tags": "tools agents",
-            "label": "Models",
-            "url": "../models/2026-09-11.html"
-          },
-          {
-            "tags": "tools governance",
-            "label": "Voices",
-            "url": "../voices/2026-09-11.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-10",
-        "title": "AI Content Radar",
-        "summary": "无新增高可信发布；继续验证 Sandbox、SDK 回归与双侧安全评测。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-10.html",
-            "label": "Daily",
-            "tags": "daily evidence"
-          },
-          {
-            "url": "../projects/2026-09-10.html",
-            "label": "Projects",
-            "tags": "sandbox tools"
-          },
-          {
-            "url": "../news/2026-09-10.html",
-            "label": "Events",
-            "tags": "governance verification"
-          },
-          {
-            "url": "../models/2026-09-10.html",
-            "label": "Models",
-            "tags": "safety evaluation"
-          },
-          {
-            "url": "../voices/2026-09-10.html",
-            "label": "Voices",
-            "tags": "governance evidence"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-09",
-        "title": "AI Content Radar",
-        "summary": "企业托管 Sandbox 进入 JetBrains；用双侧指标评测安全拒绝。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-09-09.html",
-            "tags": "daily sandbox"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-09-09.html",
-            "tags": "copilot sandbox"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-09-09.html",
-            "tags": "governance ide"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-09-09.html",
-            "tags": "safety evaluation"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-09-09.html",
-            "tags": "governance refusal"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-08",
-        "title": "AI Content Radar",
-        "summary": "近 24 小时无新增高可信发布；完成 Copilot 策略准备与 agent 责任设计。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "tags": "daily governance",
-            "label": "Daily",
-            "url": "../daily/2026-09-08.html"
-          },
-          {
-            "tags": "agent-merge tools",
-            "label": "Projects",
-            "url": "../projects/2026-09-08.html"
-          },
-          {
-            "tags": "policy review",
-            "label": "Events",
-            "url": "../news/2026-09-08.html"
-          },
-          {
-            "tags": "agents evaluation",
-            "label": "Models",
-            "url": "../models/2026-09-08.html"
-          },
-          {
-            "tags": "governance accountability",
-            "label": "Voices",
-            "url": "../voices/2026-09-08.html"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-07",
-        "title": "AI Content Radar",
-        "summary": "近 24 小时无新增高可信发布；继续完成 Copilot agent 治理清单。X 抓取状态：x_fetch_no_cache。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-07.html",
-            "tags": "daily governance",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-09-07.html",
-            "tags": "agent-merge tools",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-09-07.html",
-            "tags": "policy billing",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-09-07.html",
-            "tags": "gpt-6-astra evaluation",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-09-07.html",
-            "tags": "governance approval",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-06",
-        "title": "AI Content Radar",
-        "summary": "GPT-6 Astra 进入 Copilot；统一体验前的策略审阅。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-06.html",
-            "tags": "daily gpt-6-astra",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-09-06.html",
-            "tags": "copilot evaluation",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-09-06.html",
-            "tags": "policy governance",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-09-06.html",
-            "tags": "coding agents",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-09-06.html",
-            "tags": "adoption change-management",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-05",
-        "title": "AI Content Radar",
-        "summary": "Agent Merge 公测、内容排除进入 agent 工作流。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "tags": "daily agents",
-            "url": "../daily/2026-09-05.html",
-            "label": "Daily"
-          },
-          {
-            "tags": "agent-merge tools",
-            "url": "../projects/2026-09-05.html",
-            "label": "Projects"
-          },
-          {
-            "tags": "copilot governance",
-            "url": "../news/2026-09-05.html",
-            "label": "Events"
-          },
-          {
-            "tags": "retrieval evaluation",
-            "url": "../models/2026-09-05.html",
-            "label": "Models"
-          },
-          {
-            "tags": "governance adoption",
-            "url": "../voices/2026-09-05.html",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-04",
-        "title": "AI Content Radar",
-        "summary": "Copilot 模型迁移清单与 NeoMME 视觉文档检索。X 抓取状态：python_stdout_encoding_error。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-04.html",
-            "label": "Daily",
-            "tags": "daily model-lifecycle"
-          },
-          {
-            "url": "../projects/2026-09-04.html",
-            "label": "Projects",
-            "tags": "copilot tools"
-          },
-          {
-            "url": "../news/2026-09-04.html",
-            "label": "Events",
-            "tags": "copilot migration"
-          },
-          {
-            "url": "../models/2026-09-04.html",
-            "label": "Models",
-            "tags": "multimodal retrieval"
-          },
-          {
-            "url": "../voices/2026-09-04.html",
-            "label": "Voices",
-            "tags": "governance evaluation"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-03",
-        "title": "AI Content Radar",
-        "summary": "Agent 上下文边界与企业默认模型策略。X 抓取状态：python_stdout_encoding_error。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-03.html",
-            "tags": "daily governance",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-09-03.html",
-            "tags": "agents tools",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-09-03.html",
-            "tags": "copilot governance",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-09-03.html",
-            "tags": "models evaluation",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-09-03.html",
-            "tags": "governance context",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-02",
-        "title": "AI Content Radar",
-        "summary": "模型迁移、Copilot 计费与开放模型的证据分层。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-02.html",
-            "label": "Daily",
-            "tags": "daily governance"
-          },
-          {
-            "url": "../projects/2026-09-02.html",
-            "label": "Projects",
-            "tags": "agents tools"
-          },
-          {
-            "url": "../news/2026-09-02.html",
-            "label": "Events",
-            "tags": "copilot billing"
-          },
-          {
-            "url": "../models/2026-09-02.html",
-            "label": "Models",
-            "tags": "open-models evaluation"
-          },
-          {
-            "url": "../voices/2026-09-02.html",
-            "label": "Voices",
-            "tags": "governance adoption"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-01",
-        "title": "AI Content Radar",
-        "summary": "模型迁移、Copilot 计费与开放模型的证据分层。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "url": "../daily/2026-09-01.html",
-            "label": "Daily",
-            "tags": "daily governance"
-          },
-          {
-            "url": "../projects/2026-09-01.html",
-            "label": "Projects",
-            "tags": "agents tools"
-          },
-          {
-            "url": "../news/2026-09-01.html",
-            "label": "Events",
-            "tags": "copilot billing"
-          },
-          {
-            "url": "../models/2026-09-01.html",
-            "label": "Models",
-            "tags": "open-models evaluation"
-          },
-          {
-            "url": "../voices/2026-09-01.html",
-            "label": "Voices",
-            "tags": "governance adoption"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-31",
-        "title": "AI Content Radar",
-        "summary": "插件化交付、Slack 协作 agent 与开放模型证据分层。X 抓取状态：python_stdout_encoding_error。",
-        "sections": [
-          {
-            "tags": "daily agents",
-            "url": "../daily/2026-08-31.html",
-            "label": "Daily"
-          },
-          {
-            "tags": "plugins tools",
-            "url": "../projects/2026-08-31.html",
-            "label": "Projects"
-          },
-          {
-            "tags": "copilot collaboration",
-            "url": "../news/2026-08-31.html",
-            "label": "Events"
-          },
-          {
-            "tags": "open-models evaluation",
-            "url": "../models/2026-08-31.html",
-            "label": "Models"
-          },
-          {
-            "tags": "governance adoption",
-            "url": "../voices/2026-08-31.html",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-30",
-        "title": "AI Content Radar",
-        "summary": "Agent 插件化、团队协作入口与语音评测覆盖。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "url": "../daily/2026-08-30.html",
-            "tags": "daily agents",
-            "label": "Daily"
-          },
-          {
-            "url": "../projects/2026-08-30.html",
-            "tags": "plugins tools",
-            "label": "Projects"
-          },
-          {
-            "url": "../news/2026-08-30.html",
-            "tags": "copilot collaboration",
-            "label": "Events"
-          },
-          {
-            "url": "../models/2026-08-30.html",
-            "tags": "asr evaluation",
-            "label": "Models"
-          },
-          {
-            "url": "../voices/2026-08-30.html",
-            "tags": "governance inclusion",
-            "label": "Voices"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-28",
-        "title": "AI Content Radar",
-        "summary": "插件化交付、模型迁移与开源采用信号。X 抓取状态：python_access_denied。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-08-28.html",
-            "tags": "daily agents"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-08-28.html",
-            "tags": "plugins tools"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-08-28.html",
-            "tags": "copilot migration"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-08-28.html",
-            "tags": "open-models evaluation"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-08-28.html",
-            "tags": "governance regression"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-26",
-        "title": "AI Content Radar",
-        "summary": "Agent 插件化、Copilot 模型迁移与开源采用信号。X 本地抓取未成功。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-08-26.html",
-            "tags": "daily agents"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-08-26.html",
-            "tags": "plugins tools"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-08-26.html",
-            "tags": "copilot migration"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-08-26.html",
-            "tags": "open-models evaluation"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-08-26.html",
-            "tags": "governance regression"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-25",
-        "title": "AI Content Radar",
-        "summary": "模型扩容、默认策略与开源模型采用证据。X 候选仅本地缓存。",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-08-25.html",
-            "tags": "daily governance"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-08-25.html",
-            "tags": "copilot tools"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-08-25.html",
-            "tags": "policy governance"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-08-25.html",
-            "tags": "open-models evaluation"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-08-25.html",
-            "tags": "adoption routing"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-12",
-        "title": "AI Content Radar",
-        "summary": "Model choice, MCP connectivity, and agent risk governance. X status: execution_policy_blocked.",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-08-12.html",
-            "tags": "overview daily"
-          },
-          {
-            "label": "Projects",
-            "url": "../projects/2026-08-12.html",
-            "tags": "copilot tools"
-          },
-          {
-            "label": "Events",
-            "url": "../news/2026-08-12.html",
-            "tags": "mcp governance"
-          },
-          {
-            "label": "Models",
-            "url": "../models/2026-08-12.html",
-            "tags": "agents evaluation"
-          },
-          {
-            "label": "Voices",
-            "url": "../voices/2026-08-12.html",
-            "tags": "safety adoption"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-09",
-        "title": "AI Content Radar",
-        "summary": "Prior daily report.",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-08-09.html",
-            "tags": "overview daily"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-05",
-        "title": "AI Content Radar",
-        "summary": "Prior daily report.",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-08-05.html",
-            "tags": "overview daily"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-02",
-        "title": "AI Content Radar",
-        "summary": "Prior daily report.",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-08-02.html",
-            "tags": "overview daily"
-          }
-        ]
-      },
-      {
-        "date": "2026-08-01",
-        "title": "AI Content Radar",
-        "summary": "Prior daily report.",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-08-01.html",
-            "tags": "overview daily"
-          }
-        ]
-      },
-      {
-        "date": "2026-07-29",
-        "title": "AI Content Radar",
-        "summary": "Prior daily report.",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-07-29.html",
-            "tags": "overview daily"
-          }
-        ]
-      },
-      {
-        "date": "2026-07-28",
-        "title": "AI Content Radar",
-        "summary": "Prior daily report.",
-        "sections": [
-          {
-            "label": "Daily",
-            "url": "../daily/2026-07-28.html",
-            "tags": "overview daily"
-          }
-        ]
-      }
-    ]
-  }
-]
-
+{
+  "generated_at": "2026-11-30",
+  "reports": [
+    {
+      "date": "2026-11-30",
+      "title": "AI Content Radar",
+      "summary": "多 Agent 先定义协作与评测，再扩大规模；同时复核 Copilot 审查计费归属。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {"url": "../daily/2026-11-30.html", "label": "Daily", "tags": ["daily", "agent-evaluation"]},
+        {"url": "../projects/2026-11-30.html", "label": "Projects", "tags": ["agents", "trl"]},
+        {"url": "../news/2026-11-30.html", "label": "Events", "tags": ["copilot", "billing"]},
+        {"url": "../models/2026-11-30.html", "label": "Models", "tags": ["evaluation", "systems"]},
+        {"url": "../voices/2026-11-30.html", "label": "Voices", "tags": ["orchestration", "evidence"]}
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "title": "AI Content Radar",
+      "summary": "生成式视频的速度与可复现性：以公开工程记录复查模型、硬件与运行时边界。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "url": "../daily/2026-11-28.html",
+          "tags": [
+            "daily",
+            "video-generation"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-11-28.html",
+          "tags": [
+            "ltx-2.5",
+            "diffusers"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-11-28.html",
+          "tags": [
+            "trainium3",
+            "benchmark"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-11-28.html",
+          "tags": [
+            "video-model",
+            "evaluation"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-11-28.html",
+          "tags": [
+            "model-selection",
+            "safety"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-18",
+      "title": "AI Content Radar",
+      "summary": "Indic 预训练数据与 Copilot 模型迁移：以来源追溯和可重复验收管理 AI 依赖。X 抓取状态：x_fetch_no_cache。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "label": "Daily",
+          "url": "../daily/2026-10-18.html"
+        },
+        {
+          "tags": [
+            "dataset",
+            "multilingual"
+          ],
+          "label": "Projects",
+          "url": "../projects/2026-10-18.html"
+        },
+        {
+          "tags": [
+            "copilot",
+            "deprecation"
+          ],
+          "label": "Events",
+          "url": "../news/2026-10-18.html"
+        },
+        {
+          "tags": [
+            "pretraining",
+            "evaluation"
+          ],
+          "label": "Models",
+          "url": "../models/2026-10-18.html"
+        },
+        {
+          "tags": [
+            "migration",
+            "audit"
+          ],
+          "label": "Voices",
+          "url": "../voices/2026-10-18.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "title": "AI Content Radar",
+      "summary": "许可证合规 GA 与 Tokenizers 可复现实验：先把 agent 依赖选择和性能基线纳入审查。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "label": "Daily",
+          "url": "../daily/2026-10-17.html"
+        },
+        {
+          "tags": [
+            "tokenizers",
+            "benchmark"
+          ],
+          "label": "Projects",
+          "url": "../projects/2026-10-17.html"
+        },
+        {
+          "tags": [
+            "license",
+            "policy"
+          ],
+          "label": "Events",
+          "url": "../news/2026-10-17.html"
+        },
+        {
+          "tags": [
+            "evaluation",
+            "tokenization"
+          ],
+          "label": "Models",
+          "url": "../models/2026-10-17.html"
+        },
+        {
+          "tags": [
+            "agents",
+            "audit"
+          ],
+          "label": "Voices",
+          "url": "../voices/2026-10-17.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "title": "AI Content Radar",
+      "summary": "AI Scan 与 agentic autofix GA；修复能力应与验证、预算和人工合并一起度量。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "security"
+          ],
+          "url": "../daily/2026-10-16.html",
+          "label": "Daily"
+        },
+        {
+          "tags": [
+            "ai-scan",
+            "codeql"
+          ],
+          "url": "../projects/2026-10-16.html",
+          "label": "Projects"
+        },
+        {
+          "tags": [
+            "agentic-autofix",
+            "governance"
+          ],
+          "url": "../news/2026-10-16.html",
+          "label": "Events"
+        },
+        {
+          "tags": [
+            "indic",
+            "data-provenance"
+          ],
+          "url": "../models/2026-10-16.html",
+          "label": "Models"
+        },
+        {
+          "tags": [
+            "review",
+            "budget"
+          ],
+          "url": "../voices/2026-10-16.html",
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "title": "AI Content Radar",
+      "summary": "Copilot 新模型的策略化上线与 HiRO-ACEv2 的适用域验证。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "evaluation"
+          ],
+          "url": "../daily/2026-10-15.html"
+        },
+        {
+          "label": "Projects",
+          "tags": [
+            "copilot",
+            "model-routing"
+          ],
+          "url": "../projects/2026-10-15.html"
+        },
+        {
+          "label": "Events",
+          "tags": [
+            "governance",
+            "policy"
+          ],
+          "url": "../news/2026-10-15.html"
+        },
+        {
+          "label": "Models",
+          "tags": [
+            "scientific-ai",
+            "evaluation"
+          ],
+          "url": "../models/2026-10-15.html"
+        },
+        {
+          "label": "Voices",
+          "tags": [
+            "reproducibility",
+            "rollbacks"
+          ],
+          "url": "../voices/2026-10-15.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "title": "AI Content Radar",
+      "summary": "Gemini 4 Argon 进入 Copilot；LFM2.5-24B-A2B 提供端侧私有 agent 信号。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "url": "../daily/2026-10-14.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "model-routing"
+          ]
+        },
+        {
+          "url": "../projects/2026-10-14.html",
+          "label": "Projects",
+          "tags": [
+            "copilot",
+            "edge-agent"
+          ]
+        },
+        {
+          "url": "../news/2026-10-14.html",
+          "label": "Events",
+          "tags": [
+            "enterprise",
+            "policy"
+          ]
+        },
+        {
+          "url": "../models/2026-10-14.html",
+          "label": "Models",
+          "tags": [
+            "lfm",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../voices/2026-10-14.html",
+          "label": "Voices",
+          "tags": [
+            "governance",
+            "rollbacks"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "title": "AI Content Radar",
+      "summary": "默认模型与 MCP 启动进入 IDE 管理面；10 月 19 日模型迁移需完成回归。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "url": "../daily/2026-10-12.html",
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-10-12.html",
+          "tags": [
+            "mcp",
+            "secret-protection"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-10-12.html",
+          "tags": [
+            "copilot",
+            "migration"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-10-12.html",
+          "tags": [
+            "model-routing",
+            "evaluation"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-10-12.html",
+          "tags": [
+            "governance",
+            "vram"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-09",
+      "title": "AI Content Radar",
+      "summary": "OpenAI 披露虚假前台行动；本期未确认高可信新模型，保留仓库安全与评测核验路径。X 抓取状态：x_fetch_no_cache。",
+      "sections": [
+        {
+          "url": "../daily/2026-10-09.html",
+          "tags": [
+            "daily",
+            "safety"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-10-09.html",
+          "tags": [
+            "secret-scanning",
+            "agent"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-10-09.html",
+          "tags": [
+            "trust-safety",
+            "provenance"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-10-09.html",
+          "tags": [
+            "model-cards",
+            "evaluation"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-10-09.html",
+          "tags": [
+            "governance",
+            "workflow"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "title": "AI Content Radar",
+      "summary": "近 24 小时未确认高可信一手新增；保留工具、模型卡与升级基线的核验路径。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-10-08.html",
+          "tags": [
+            "daily",
+            "verification"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-10-08.html",
+          "tags": [
+            "copilot",
+            "local-ai"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-10-08.html",
+          "tags": [
+            "evidence",
+            "governance"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-10-08.html",
+          "tags": [
+            "model-cards",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-10-08.html",
+          "tags": [
+            "evidence",
+            "methodology"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "title": "AI Content Radar",
+      "summary": "Opus 5.5 上线，本地 GGUF 进入 Transformers 工作流；模型升级和代理链路都应验证。X 抓取状态：x_fetch_no_cache。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-09-23.html",
+          "tags": [
+            "daily",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-09-23.html",
+          "tags": [
+            "transformers",
+            "local-ai"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-09-23.html",
+          "tags": [
+            "claude",
+            "governance"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-09-23.html",
+          "tags": [
+            "opus",
+            "benchmarking"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-09-23.html",
+          "tags": [
+            "security",
+            "supply-chain"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "title": "AI Content Radar",
+      "summary": "Copilot 的策略和审查默认值将在 9 月 28 日迎来变更窗口；agent 环境需分层复现。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "label": "Daily",
+          "url": "../daily/2026-09-22.html"
+        },
+        {
+          "tags": [
+            "code-review",
+            "workflow"
+          ],
+          "label": "Projects",
+          "url": "../projects/2026-09-22.html"
+        },
+        {
+          "tags": [
+            "copilot",
+            "policy"
+          ],
+          "label": "Events",
+          "url": "../news/2026-09-22.html"
+        },
+        {
+          "tags": [
+            "agents",
+            "reproducibility"
+          ],
+          "label": "Models",
+          "url": "../models/2026-09-22.html"
+        },
+        {
+          "tags": [
+            "observability",
+            "governance"
+          ],
+          "label": "Voices",
+          "url": "../voices/2026-09-22.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "title": "AI Content Radar",
+      "summary": "Copilot 模型迁移有明确日期；数据库 agent 的失败需要分清模型、工具与环境。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-21.html",
+          "tags": [
+            "daily",
+            "migration"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-09-21.html",
+          "tags": [
+            "workflow",
+            "evaluation"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-09-21.html",
+          "tags": [
+            "migration",
+            "copilot"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-09-21.html",
+          "tags": [
+            "agents",
+            "reproducibility"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-09-21.html",
+          "tags": [
+            "observability",
+            "accountability"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-20",
+      "title": "AI Content Radar",
+      "summary": "Copilot 审查进度与处理理由可追溯；本期无新基础模型，以研究自动化与治理信号作补充。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "review"
+          ],
+          "url": "../daily/2026-09-20.html"
+        },
+        {
+          "label": "Projects",
+          "tags": [
+            "review",
+            "workflow"
+          ],
+          "url": "../projects/2026-09-20.html"
+        },
+        {
+          "label": "Events",
+          "tags": [
+            "governance",
+            "review"
+          ],
+          "url": "../news/2026-09-20.html"
+        },
+        {
+          "label": "Models",
+          "tags": [
+            "research",
+            "evaluation"
+          ],
+          "url": "../models/2026-09-20.html"
+        },
+        {
+          "label": "Voices",
+          "tags": [
+            "governance",
+            "accountability"
+          ],
+          "url": "../voices/2026-09-20.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-19",
+      "title": "AI Content Radar",
+      "summary": "Copilot 审查进度可追溯，Sentry 进入修复画布；模型迁移需在 10 月 19 日前验证。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "review"
+          ],
+          "url": "../daily/2026-09-19.html"
+        },
+        {
+          "label": "Projects",
+          "tags": [
+            "sentry",
+            "tools"
+          ],
+          "url": "../projects/2026-09-19.html"
+        },
+        {
+          "label": "Events",
+          "tags": [
+            "review",
+            "migration"
+          ],
+          "url": "../news/2026-09-19.html"
+        },
+        {
+          "label": "Models",
+          "tags": [
+            "model-lifecycle",
+            "migration"
+          ],
+          "url": "../models/2026-09-19.html"
+        },
+        {
+          "label": "Voices",
+          "tags": [
+            "governance",
+            "traceability"
+          ],
+          "url": "../voices/2026-09-19.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "title": "AI Content Radar",
+      "summary": "AI Scan 扩展覆盖，Copilot 预算申请正式可用；X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "url": "../daily/2026-09-17.html",
+          "label": "Daily"
+        },
+        {
+          "tags": [
+            "budget",
+            "operations"
+          ],
+          "url": "../projects/2026-09-17.html",
+          "label": "Projects"
+        },
+        {
+          "tags": [
+            "security",
+            "ai-scan"
+          ],
+          "url": "../news/2026-09-17.html",
+          "label": "Events"
+        },
+        {
+          "tags": [
+            "safety",
+            "reporting"
+          ],
+          "url": "../models/2026-09-17.html",
+          "label": "Models"
+        },
+        {
+          "tags": [
+            "reliability",
+            "evaluation"
+          ],
+          "url": "../voices/2026-09-17.html",
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "title": "AI Content Radar",
+      "summary": "AI 协助建立仓库治理分类；X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-09-16.html",
+          "tags": [
+            "daily",
+            "governance"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-09-16.html",
+          "tags": [
+            "governance",
+            "metadata"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-09-16.html",
+          "tags": [
+            "rulesets",
+            "review"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-09-16.html",
+          "tags": [
+            "evaluation",
+            "classification"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-09-16.html",
+          "tags": [
+            "evidence",
+            "governance"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "title": "AI Content Radar",
+      "summary": "自动选模的成本、质量与延迟取舍；X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-09-15.html",
+          "tags": [
+            "daily",
+            "routing"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-09-15.html",
+          "tags": [
+            "routing",
+            "cost"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-09-15.html",
+          "tags": [
+            "governance",
+            "configuration"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-09-15.html",
+          "tags": [
+            "evaluation",
+            "routing"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-09-15.html",
+          "tags": [
+            "evidence",
+            "accountability"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "title": "AI Content Radar",
+      "summary": "自动解决审查评论与可控 agent 自动化；X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-14.html",
+          "tags": [
+            "daily",
+            "automation"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-09-14.html",
+          "tags": [
+            "routing",
+            "agents"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-09-14.html",
+          "tags": [
+            "review",
+            "governance"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-09-14.html",
+          "tags": [
+            "timeseries",
+            "evaluation"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-09-14.html",
+          "tags": [
+            "automation",
+            "accountability"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-13",
+      "title": "AI Content Radar",
+      "summary": "定时 agent、实验性路由与企业沙箱；X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "automation"
+          ],
+          "url": "../daily/2026-09-13.html",
+          "label": "Daily"
+        },
+        {
+          "tags": [
+            "routing",
+            "agents"
+          ],
+          "url": "../projects/2026-09-13.html",
+          "label": "Projects"
+        },
+        {
+          "tags": [
+            "governance",
+            "sandbox"
+          ],
+          "url": "../news/2026-09-13.html",
+          "label": "Events"
+        },
+        {
+          "tags": [
+            "evaluation",
+            "sandbox"
+          ],
+          "url": "../models/2026-09-13.html",
+          "label": "Models"
+        },
+        {
+          "tags": [
+            "automation",
+            "governance"
+          ],
+          "url": "../voices/2026-09-13.html",
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-12",
+      "title": "AI Content Radar",
+      "summary": "Agents API、模型退役迁移与环境分层评测；X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-09-12.html",
+          "tags": [
+            "daily",
+            "agents"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-09-12.html",
+          "tags": [
+            "sdk",
+            "agents"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-09-12.html",
+          "tags": [
+            "models",
+            "migration"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-09-12.html",
+          "tags": [
+            "evaluation",
+            "sandbox"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-09-12.html",
+          "tags": [
+            "evaluation",
+            "governance"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "title": "AI Content Radar",
+      "summary": "企业托管 agent 权限与密钥到期控制；X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "label": "Daily",
+          "url": "../daily/2026-09-11.html"
+        },
+        {
+          "tags": [
+            "agent",
+            "permissions"
+          ],
+          "label": "Projects",
+          "url": "../projects/2026-09-11.html"
+        },
+        {
+          "tags": [
+            "governance",
+            "audit"
+          ],
+          "label": "Events",
+          "url": "../news/2026-09-11.html"
+        },
+        {
+          "tags": [
+            "tools",
+            "agents"
+          ],
+          "label": "Models",
+          "url": "../models/2026-09-11.html"
+        },
+        {
+          "tags": [
+            "tools",
+            "governance"
+          ],
+          "label": "Voices",
+          "url": "../voices/2026-09-11.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-10",
+      "title": "AI Content Radar",
+      "summary": "无新增高可信发布；继续验证 Sandbox、SDK 回归与双侧安全评测。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-10.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "evidence"
+          ]
+        },
+        {
+          "url": "../projects/2026-09-10.html",
+          "label": "Projects",
+          "tags": [
+            "sandbox",
+            "tools"
+          ]
+        },
+        {
+          "url": "../news/2026-09-10.html",
+          "label": "Events",
+          "tags": [
+            "governance",
+            "verification"
+          ]
+        },
+        {
+          "url": "../models/2026-09-10.html",
+          "label": "Models",
+          "tags": [
+            "safety",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../voices/2026-09-10.html",
+          "label": "Voices",
+          "tags": [
+            "governance",
+            "evidence"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "title": "AI Content Radar",
+      "summary": "企业托管 Sandbox 进入 JetBrains；用双侧指标评测安全拒绝。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-09-09.html",
+          "tags": [
+            "daily",
+            "sandbox"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-09-09.html",
+          "tags": [
+            "copilot",
+            "sandbox"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-09-09.html",
+          "tags": [
+            "governance",
+            "ide"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-09-09.html",
+          "tags": [
+            "safety",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-09-09.html",
+          "tags": [
+            "governance",
+            "refusal"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "title": "AI Content Radar",
+      "summary": "近 24 小时无新增高可信发布；完成 Copilot 策略准备与 agent 责任设计。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "label": "Daily",
+          "url": "../daily/2026-09-08.html"
+        },
+        {
+          "tags": [
+            "agent-merge",
+            "tools"
+          ],
+          "label": "Projects",
+          "url": "../projects/2026-09-08.html"
+        },
+        {
+          "tags": [
+            "policy",
+            "review"
+          ],
+          "label": "Events",
+          "url": "../news/2026-09-08.html"
+        },
+        {
+          "tags": [
+            "agents",
+            "evaluation"
+          ],
+          "label": "Models",
+          "url": "../models/2026-09-08.html"
+        },
+        {
+          "tags": [
+            "governance",
+            "accountability"
+          ],
+          "label": "Voices",
+          "url": "../voices/2026-09-08.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "title": "AI Content Radar",
+      "summary": "近 24 小时无新增高可信发布；继续完成 Copilot agent 治理清单。X 抓取状态：x_fetch_no_cache。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-07.html",
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-09-07.html",
+          "tags": [
+            "agent-merge",
+            "tools"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-09-07.html",
+          "tags": [
+            "policy",
+            "billing"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-09-07.html",
+          "tags": [
+            "gpt-6-astra",
+            "evaluation"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-09-07.html",
+          "tags": [
+            "governance",
+            "approval"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-06",
+      "title": "AI Content Radar",
+      "summary": "GPT-6 Astra 进入 Copilot；统一体验前的策略审阅。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-06.html",
+          "tags": [
+            "daily",
+            "gpt-6-astra"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-09-06.html",
+          "tags": [
+            "copilot",
+            "evaluation"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-09-06.html",
+          "tags": [
+            "policy",
+            "governance"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-09-06.html",
+          "tags": [
+            "coding",
+            "agents"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-09-06.html",
+          "tags": [
+            "adoption",
+            "change-management"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-05",
+      "title": "AI Content Radar",
+      "summary": "Agent Merge 公测、内容排除进入 agent 工作流。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "agents"
+          ],
+          "url": "../daily/2026-09-05.html",
+          "label": "Daily"
+        },
+        {
+          "tags": [
+            "agent-merge",
+            "tools"
+          ],
+          "url": "../projects/2026-09-05.html",
+          "label": "Projects"
+        },
+        {
+          "tags": [
+            "copilot",
+            "governance"
+          ],
+          "url": "../news/2026-09-05.html",
+          "label": "Events"
+        },
+        {
+          "tags": [
+            "retrieval",
+            "evaluation"
+          ],
+          "url": "../models/2026-09-05.html",
+          "label": "Models"
+        },
+        {
+          "tags": [
+            "governance",
+            "adoption"
+          ],
+          "url": "../voices/2026-09-05.html",
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "title": "AI Content Radar",
+      "summary": "Copilot 模型迁移清单与 NeoMME 视觉文档检索。X 抓取状态：python_stdout_encoding_error。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-04.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "model-lifecycle"
+          ]
+        },
+        {
+          "url": "../projects/2026-09-04.html",
+          "label": "Projects",
+          "tags": [
+            "copilot",
+            "tools"
+          ]
+        },
+        {
+          "url": "../news/2026-09-04.html",
+          "label": "Events",
+          "tags": [
+            "copilot",
+            "migration"
+          ]
+        },
+        {
+          "url": "../models/2026-09-04.html",
+          "label": "Models",
+          "tags": [
+            "multimodal",
+            "retrieval"
+          ]
+        },
+        {
+          "url": "../voices/2026-09-04.html",
+          "label": "Voices",
+          "tags": [
+            "governance",
+            "evaluation"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "title": "AI Content Radar",
+      "summary": "Agent 上下文边界与企业默认模型策略。X 抓取状态：python_stdout_encoding_error。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-03.html",
+          "tags": [
+            "daily",
+            "governance"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-09-03.html",
+          "tags": [
+            "agents",
+            "tools"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-09-03.html",
+          "tags": [
+            "copilot",
+            "governance"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-09-03.html",
+          "tags": [
+            "models",
+            "evaluation"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-09-03.html",
+          "tags": [
+            "governance",
+            "context"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "title": "AI Content Radar",
+      "summary": "模型迁移、Copilot 计费与开放模型的证据分层。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-02.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "governance"
+          ]
+        },
+        {
+          "url": "../projects/2026-09-02.html",
+          "label": "Projects",
+          "tags": [
+            "agents",
+            "tools"
+          ]
+        },
+        {
+          "url": "../news/2026-09-02.html",
+          "label": "Events",
+          "tags": [
+            "copilot",
+            "billing"
+          ]
+        },
+        {
+          "url": "../models/2026-09-02.html",
+          "label": "Models",
+          "tags": [
+            "open-models",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../voices/2026-09-02.html",
+          "label": "Voices",
+          "tags": [
+            "governance",
+            "adoption"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "title": "AI Content Radar",
+      "summary": "模型迁移、Copilot 计费与开放模型的证据分层。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "url": "../daily/2026-09-01.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "governance"
+          ]
+        },
+        {
+          "url": "../projects/2026-09-01.html",
+          "label": "Projects",
+          "tags": [
+            "agents",
+            "tools"
+          ]
+        },
+        {
+          "url": "../news/2026-09-01.html",
+          "label": "Events",
+          "tags": [
+            "copilot",
+            "billing"
+          ]
+        },
+        {
+          "url": "../models/2026-09-01.html",
+          "label": "Models",
+          "tags": [
+            "open-models",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../voices/2026-09-01.html",
+          "label": "Voices",
+          "tags": [
+            "governance",
+            "adoption"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "title": "AI Content Radar",
+      "summary": "插件化交付、Slack 协作 agent 与开放模型证据分层。X 抓取状态：python_stdout_encoding_error。",
+      "sections": [
+        {
+          "tags": [
+            "daily",
+            "agents"
+          ],
+          "url": "../daily/2026-08-31.html",
+          "label": "Daily"
+        },
+        {
+          "tags": [
+            "plugins",
+            "tools"
+          ],
+          "url": "../projects/2026-08-31.html",
+          "label": "Projects"
+        },
+        {
+          "tags": [
+            "copilot",
+            "collaboration"
+          ],
+          "url": "../news/2026-08-31.html",
+          "label": "Events"
+        },
+        {
+          "tags": [
+            "open-models",
+            "evaluation"
+          ],
+          "url": "../models/2026-08-31.html",
+          "label": "Models"
+        },
+        {
+          "tags": [
+            "governance",
+            "adoption"
+          ],
+          "url": "../voices/2026-08-31.html",
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-30",
+      "title": "AI Content Radar",
+      "summary": "Agent 插件化、团队协作入口与语音评测覆盖。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "url": "../daily/2026-08-30.html",
+          "tags": [
+            "daily",
+            "agents"
+          ],
+          "label": "Daily"
+        },
+        {
+          "url": "../projects/2026-08-30.html",
+          "tags": [
+            "plugins",
+            "tools"
+          ],
+          "label": "Projects"
+        },
+        {
+          "url": "../news/2026-08-30.html",
+          "tags": [
+            "copilot",
+            "collaboration"
+          ],
+          "label": "Events"
+        },
+        {
+          "url": "../models/2026-08-30.html",
+          "tags": [
+            "asr",
+            "evaluation"
+          ],
+          "label": "Models"
+        },
+        {
+          "url": "../voices/2026-08-30.html",
+          "tags": [
+            "governance",
+            "inclusion"
+          ],
+          "label": "Voices"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "title": "AI Content Radar",
+      "summary": "插件化交付、模型迁移与开源采用信号。X 抓取状态：python_access_denied。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-08-28.html",
+          "tags": [
+            "daily",
+            "agents"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-08-28.html",
+          "tags": [
+            "plugins",
+            "tools"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-08-28.html",
+          "tags": [
+            "copilot",
+            "migration"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-08-28.html",
+          "tags": [
+            "open-models",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-08-28.html",
+          "tags": [
+            "governance",
+            "regression"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "title": "AI Content Radar",
+      "summary": "Agent 插件化、Copilot 模型迁移与开源采用信号。X 本地抓取未成功。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-08-26.html",
+          "tags": [
+            "daily",
+            "agents"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-08-26.html",
+          "tags": [
+            "plugins",
+            "tools"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-08-26.html",
+          "tags": [
+            "copilot",
+            "migration"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-08-26.html",
+          "tags": [
+            "open-models",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-08-26.html",
+          "tags": [
+            "governance",
+            "regression"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "title": "AI Content Radar",
+      "summary": "模型扩容、默认策略与开源模型采用证据。X 候选仅本地缓存。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-08-25.html",
+          "tags": [
+            "daily",
+            "governance"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-08-25.html",
+          "tags": [
+            "copilot",
+            "tools"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-08-25.html",
+          "tags": [
+            "policy",
+            "governance"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-08-25.html",
+          "tags": [
+            "open-models",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-08-25.html",
+          "tags": [
+            "adoption",
+            "routing"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-12",
+      "title": "AI Content Radar",
+      "summary": "Model choice, MCP connectivity, and agent risk governance. X status: execution_policy_blocked.",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-08-12.html",
+          "tags": [
+            "overview",
+            "daily"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-08-12.html",
+          "tags": [
+            "copilot",
+            "tools"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-08-12.html",
+          "tags": [
+            "mcp",
+            "governance"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-08-12.html",
+          "tags": [
+            "agents",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-08-12.html",
+          "tags": [
+            "safety",
+            "adoption"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-09",
+      "title": "AI Content Radar",
+      "summary": "Prior daily report.",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-08-09.html",
+          "tags": [
+            "overview",
+            "daily"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-05",
+      "title": "AI Content Radar",
+      "summary": "Prior daily report.",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-08-05.html",
+          "tags": [
+            "overview",
+            "daily"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-02",
+      "title": "AI Content Radar",
+      "summary": "Prior daily report.",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-08-02.html",
+          "tags": [
+            "overview",
+            "daily"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-01",
+      "title": "AI Content Radar",
+      "summary": "Prior daily report.",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-08-01.html",
+          "tags": [
+            "overview",
+            "daily"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-07-29",
+      "title": "AI Content Radar",
+      "summary": "Prior daily report.",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-07-29.html",
+          "tags": [
+            "overview",
+            "daily"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-07-28",
+      "title": "AI Content Radar",
+      "summary": "Prior daily report.",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-07-28.html",
+          "tags": [
+            "overview",
+            "daily"
+          ]
+        }
+      ]
+    }
+  ]
+}
