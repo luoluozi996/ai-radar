@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "reports": [
+    {
+      "date": "2026-12-01",
+      "title": "AI Content Radar",
+      "summary": "GitHub AI 用量报表新增稳定 user_id；成本与审计脚本应改用表头和稳定身份。X 抓取状态：exit_9009。",
+      "sections": [
+        {"url": "../daily/2026-12-01.html", "label": "Daily", "tags": ["daily", "agent-governance"]},
+        {"url": "../projects/2026-12-01.html", "label": "Projects", "tags": ["usage-report", "etl"]},
+        {"url": "../news/2026-12-01.html", "label": "Events", "tags": ["github", "audit"]},
+        {"url": "../models/2026-12-01.html", "label": "Models", "tags": ["evaluation", "provenance"]},
+        {"url": "../voices/2026-12-01.html", "label": "Voices", "tags": ["identity", "governance"]}
+      ]
+    },
     {
       "date": "2026-11-30",
       "title": "AI Content Radar",
@@ -1844,3 +1856,4 @@
     }
   ]
 }
+
