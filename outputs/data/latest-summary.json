@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-30",
-  "title": "AI Content Radar - 2026-11-30",
-  "headline": "把可复现的 Agent 评测接到真实交付上",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-11-30.html",
+  "date": "2026-12-01",
+  "title": "AI Content Radar - 2026-12-01",
+  "headline": "把 Agent 用量从“人名”迁移到可审计 ID",
+  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-01.html",
   "top_items": [
-    {"url": "https://huggingface.co/learn/agents-course/unit4/multi-agent-systems/intro", "title": "Hugging Face Agents Course: Multi-Agent Systems", "score": 91, "source": "Hugging Face"},
-    {"url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/", "title": "Copilot code review billing will default to the organization", "score": 89, "source": "GitHub"}
+    {"url": "https://github.blog/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1/", "title": "GitHub usage reports: user_id column", "score": 93, "source": "GitHub"}
   ],
-  "x_status": "python_runtime_not_found"
+  "x_status": "exit_9009"
 }
+
