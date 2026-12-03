@@ -1,3 +1,7 @@
+/* Load structural styles before the blue theme. */
+@import url("./radar-v2.css");
+@import url("./radar-v2-phase2.css");
+@import url("./radar-v2-phase3.css");
 /* AI Content Radar — blue/white technology visual system */
 :root{
   --bg:#f4f8ff;
@@ -53,3 +57,6 @@ a{color:#126ee8}
 .cover .eyebrow,.cover .lead{color:#d9edff!important}.cover .button{background:#fff!important;color:#0b3d91!important}.cover .button.ghost{background:transparent!important;color:#fff!important;border-color:rgba(255,255,255,.56)!important}
 .method-hero .date-card{background:linear-gradient(145deg,#092b62,#1677ff)!important}
 @media(max-width:700px){.shell{width:min(100% - 24px,1160px)}.nav a{padding:8px 11px}.hero-copy,.date-card{border-radius:14px}}
+
+.hero.compact{grid-template-columns:minmax(0,1fr)}
+.nav a.active{color:#fff}
