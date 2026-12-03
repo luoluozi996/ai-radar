@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-11-28",
+    "section": "projects",
+    "title": "用镜头图谱和种子，给视频生成留下一条可回放路径",
+    "url": "projects/2026-11-28.html"
+  },
+  {
+    "date": "2026-11-28",
+    "section": "news",
+    "title": "视频生成性能报告开始把系统瓶颈摊开",
+    "url": "news/2026-11-28.html"
+  },
+  {
+    "date": "2026-11-28",
+    "section": "models",
+    "title": "评估文生视频模型，别只看一条吞吐曲线",
+    "url": "models/2026-11-28.html"
+  },
+  {
+    "date": "2026-11-28",
+    "section": "voices",
+    "title": "“综合榜第一”不等于“最适合部署”",
+    "url": "voices/2026-11-28.html"
+  }
+]
