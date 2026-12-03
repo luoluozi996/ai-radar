@@ -1,16 +1,82 @@
-name: Legacy Daily AI Radar (disabled)
-
+name: Daily AI Radar (cloud fallback)
 on:
   workflow_dispatch:
-
+  schedule:
+    - cron: '0 0 * * *'
 permissions:
-  contents: read
-
+  contents: write
+concurrency:
+  group: radar-cloud
+  cancel-in-progress: false
 jobs:
-  disabled:
+  generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Explain disabled legacy workflow
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.RADAR_PUBLISH_TOKEN || github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate and validate fallback without replacing editorial pages
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TZ: Asia/Shanghai
+        shell: bash
         run: |
-          echo "This legacy GitHub Actions generator is disabled."
-          echo "Daily publishing is handled by the Codex local automation, which generates the multi-section report."
+          python - <<'PY'
+          import datetime, html, importlib.util, json, pathlib, re, urllib.request, urllib.parse
+          from concurrent.futures import ThreadPoolExecutor
+          root = pathlib.Path.cwd()
+          day = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date()
+          date = day.isoformat()
+          if (root / 'daily' / (date + '.html')).exists():
+              print('Editorial report already exists; preserving it.')
+              raise SystemExit(0)
+          spec = importlib.util.spec_from_file_location('radar', root / 'scripts/generate_daily_radar.py')
+          m = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(m)
+          cfg = json.loads(m.SOURCES_PATH.read_text())
+          items = []
+          for name, fn in [('GitHub', lambda: m.fetch_github(cfg, day)), ('HN', lambda: m.fetch_hn(cfg, day)), ('HF', lambda: m.fetch_hugging_face(day))]:
+              items += m.safe_fetch(name, fn, [])
+          for feed in cfg.get('rss', []):
+              items += m.safe_fetch(feed['name'], lambda: m.fetch_rss({'rss':[feed]}), [])
+          def reachable(item):
+              url = item.get('url', '')
+              if urllib.parse.urlsplit(url).scheme not in ('http', 'https'):
+                  return False
+              try:
+                  req = urllib.request.Request(url, headers={'User-Agent':'ai-radar-generator/1.0'})
+                  with urllib.request.urlopen(req, timeout=12) as response:
+                      return 200 <= response.status < 300
+              except Exception:
+                  return False
+          candidates = m.select_items(m.dedupe(items), limit=20)
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              valid = [item for item, ok in zip(candidates, pool.map(reachable, candidates)) if ok][:9]
+          if not valid:
+              raise SystemExit('No verified sources; keeping existing site.')
+          out = root / 'cloud'
+          out.mkdir(exist_ok=True)
+          cards = ''.join('<article class="item"><b>'+html.escape(i['title'])+'</b><p>'+html.escape(i['source'])+' · '+html.escape(i['summary'])+'</p><a href="'+html.escape(i['url'], quote=True)+'">打开来源</a></article>' for i in valid)
+          page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 内容雷达 · '+date+'</title><link rel="stylesheet" href="../assets/radar-v3-blue.css"><main class="shell"><nav class="nav"><a href="../index.html">项目主页</a><a href="../archive/index.html">历史归档</a></nav><section class="hero compact"><h1>云端自动简报 · '+date+'</h1><p>公开来源自动筛选；非人工编辑版，原文摘要可能为英文。链接在生成时通过 HTTP 检查。</p></section><section class="section">'+cards+'</section></main></html>'
+          (out / (date+'.html')).write_text(page, encoding='utf-8')
+          for path, prefix in [(root/'index.html',''), (root/'archive/index.html','../')]:
+              original = path.read_text(encoding='utf-8')
+              block = '<!-- cloud-radar-start --><section class="section"><article class="item"><b>云端自动简报 · '+date+'</b><p><a href="'+prefix+'cloud/'+date+'.html">阅读自动简报</a></p></article></section><!-- cloud-radar-end -->'
+              original = re.sub(r'<!-- cloud-radar-start -->.*?<!-- cloud-radar-end -->','',original,flags=re.S)
+              if '</main>' not in original:
+                  raise SystemExit('Unexpected page layout; refusing overwrite.')
+              path.write_text(original.replace('</main>',block+'</main>',1),encoding='utf-8')
+          PY
+      - name: Commit generated pages
+        run: |
+          git add -- index.html archive/index.html
+          if [ -d cloud ]; then git add -- cloud; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish verified cloud radar fallback"
+          git push
