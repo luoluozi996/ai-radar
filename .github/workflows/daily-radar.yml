@@ -65,7 +65,7 @@ jobs:
           out = root / 'cloud'
           out.mkdir(exist_ok=True)
           cards = ''.join('<article class="item"><b>'+html.escape(i['title'])+'</b><p>'+html.escape(i['source'])+' · '+html.escape(i['summary'])+'</p><a href="'+html.escape(i['url'], quote=True)+'">打开来源</a></article>' for i in valid)
-          page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 内容雷达 · '+date+'</title><link rel="stylesheet" href="../assets/radar-v3-blue.css"><main class="shell"><nav class="nav"><a href="../index.html">项目主页</a><a href="../archive/index.html">历史归档</a></nav><section class="hero compact"><h1>云端自动简报 · '+date+'</h1><p>公开来源自动筛选；非人工编辑版，原文摘要可能为英文。链接在生成时通过 HTTP 检查。</p></section><section class="section">'+cards+'</section></main></html>'
+          page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 内容雷达 · '+date+'</title><link rel="stylesheet" href="../assets/radar-v3-blue.css"><main class="shell"><nav class="nav"><a href="../index.html">项目主页</a><a href="../archive/index.html">历史归档</a></nav><section class="hero compact"><h1>最新自动简报 · '+date+'</h1><p>公开来源自动筛选；非人工编辑版，原文摘要可能为英文。链接在生成时通过 HTTP 检查。</p></section><section class="section">'+cards+'</section></main></html>'
           (out / (date+'.html')).write_text(page, encoding='utf-8')
           for path, prefix in [(root/'index.html',''), (root/'archive/index.html','../')]:
               original = path.read_text(encoding='utf-8')
@@ -76,7 +76,9 @@ jobs:
               if path.name == 'index.html' and path.parent == root:
                   original = re.sub(r'<b>最新一期 · (\d{4}-\d{2}-\d{2})</b>', r'<b>最近编辑版 · \1</b>', original)
                   original = original.replace('阅读今日日报','阅读最近编辑版')
-              path.write_text(original.replace('</main>',block+'</main>',1),encoding='utf-8')
+              anchor = '</nav>' if '</nav>' in original else '</main>'
+              updated = original.replace(anchor, anchor+block if anchor == '</nav>' else block+anchor, 1)
+              path.write_text(updated,encoding='utf-8')
           PY
       - name: Commit generated pages
         run: |
