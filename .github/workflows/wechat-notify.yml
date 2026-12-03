@@ -25,18 +25,32 @@ jobs:
     steps:
       - name: Build notification content
         id: content
+        env:
+          INPUT_DATE: ${{ inputs.report_date }}
+          INPUT_URL: ${{ inputs.report_url }}
+          INPUT_HEADLINE: ${{ inputs.headline }}
         shell: bash
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            REPORT_DATE="${{ inputs.report_date }}"
-            REPORT_URL="${{ inputs.report_url }}"
-            HEADLINE="${{ inputs.headline }}"
+            REPORT_DATE="$INPUT_DATE"
+            REPORT_URL="$INPUT_URL"
+            HEADLINE="$INPUT_HEADLINE"
           else
             REPORT_DATE="$(TZ=Asia/Shanghai date +%F)"
             REPORT_URL="https://luoluozi996.github.io/ai-radar/ai-project-radar-${REPORT_DATE}.html"
             HEADLINE="今日 AI 内容雷达已更新。"
           fi
 
+          if ! curl --fail --silent --show-error --location --max-time 30 --output /dev/null "$REPORT_URL"; then
+            REPORT_URL="https://luoluozi996.github.io/ai-radar/"
+            HEADLINE="当日页面尚未确认发布，请查看最近一期及历史归档。"
+          fi
+          if ! curl --fail --silent --show-error --location --max-time 30 --output /dev/null "$REPORT_URL"; then
+            echo "No reachable report URL; skipping notification."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "ready=true" >> "$GITHUB_OUTPUT"
           {
             echo "title=AI 内容雷达 · ${REPORT_DATE}"
             echo "desp<<EOF"
@@ -48,6 +62,7 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
       - name: Send ServerChan notification
+        if: steps.content.outputs.ready == 'true'
         env:
           SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
           TITLE: ${{ steps.content.outputs.title }}
