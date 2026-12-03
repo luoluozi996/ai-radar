@@ -1,8 +1,12 @@
 name: Daily AI Radar (cloud fallback)
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/daily-radar.yml']
   schedule:
     - cron: '0 0 * * *'
+    - cron: '0 4 * * *'
 permissions:
   contents: write
 concurrency:
@@ -69,6 +73,9 @@ jobs:
               original = re.sub(r'<!-- cloud-radar-start -->.*?<!-- cloud-radar-end -->','',original,flags=re.S)
               if '</main>' not in original:
                   raise SystemExit('Unexpected page layout; refusing overwrite.')
+              if path.name == 'index.html' and path.parent == root:
+                  original = re.sub(r'<b>最新一期 · (\d{4}-\d{2}-\d{2})</b>', r'<b>最近编辑版 · \1</b>', original)
+                  original = original.replace('阅读今日日报','阅读最近编辑版')
               path.write_text(original.replace('</main>',block+'</main>',1),encoding='utf-8')
           PY
       - name: Commit generated pages
