@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-04",
   "reports": [
+    {
+      "date": "2026-12-04",
+      "title": "AI Content Radar",
+      "summary": "Molmo 3 开放空间视觉资源；API Health alerts 让 Agent 运行指标可告警。X 抓取状态：x_fetch_no_cache。",
+      "sections": [
+        {"url": "../daily/2026-12-04.html", "label": "Daily", "tags": ["daily", "spatial-vision"]},
+        {"url": "../projects/2026-12-04.html", "label": "Projects", "tags": ["molmo-3", "grounding"]},
+        {"url": "../news/2026-12-04.html", "label": "Events", "tags": ["health-alerts", "observability"]},
+        {"url": "../models/2026-12-04.html", "label": "Models", "tags": ["vlm", "edge-ai"]},
+        {"url": "../voices/2026-12-04.html", "label": "Voices", "tags": ["alignment", "evaluation"]}
+      ]
+    },
     {
       "date": "2026-12-01",
       "title": "AI Content Radar",
@@ -1856,4 +1868,3 @@
     }
   ]
 }
-
