@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-01",
-  "title": "AI Content Radar - 2026-12-01",
-  "headline": "把 Agent 用量从“人名”迁移到可审计 ID",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-01.html",
+  "date": "2026-12-04",
+  "title": "AI Content Radar - 2026-12-04",
+  "headline": "把空间感知和可观测性一起纳入 Agent 工程",
+  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-04.html",
   "top_items": [
-    {"url": "https://github.blog/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1/", "title": "GitHub usage reports: user_id column", "score": 93, "source": "GitHub"}
+    {"url": "https://huggingface.co/blog/allenai/molmo3", "title": "Molmo 3: open spatial vision-language models", "score": 96, "source": "Ai2 / Hugging Face"},
+    {"url": "https://developers.openai.com/api/docs/changelog", "title": "OpenAI API Health alerts", "score": 92, "source": "OpenAI"}
   ],
-  "x_status": "exit_9009"
+  "x_status": "x_fetch_no_cache"
 }
-
