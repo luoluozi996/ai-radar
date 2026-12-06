@@ -1,6 +1,249 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-12-06",
   "reports": [
+    {
+      "date": "2026-12-06",
+      "title": "AI Content Radar",
+      "summary": "后量子迁移需要可验证的资产与依赖清单；预训练 loss 应与能力、监测和人类监督共同使用。X 抓取状态：ok。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-06.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "security"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-06.html",
+          "label": "Projects",
+          "tags": [
+            "pqc",
+            "migration"
+          ]
+        },
+        {
+          "url": "../news/2026-12-06.html",
+          "label": "Events",
+          "tags": [
+            "cryptography",
+            "security"
+          ]
+        },
+        {
+          "url": "../models/2026-12-06.html",
+          "label": "Models",
+          "tags": [
+            "evaluation",
+            "governance"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-06.html",
+          "label": "Voices",
+          "tags": [
+            "pacing",
+            "oversight"
+          ]
+        },
+        {
+          "url": "../x/2026-12-06.html",
+          "label": "X",
+          "tags": [
+            "x",
+            "sdlc"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "AI Content Radar",
+      "summary": "Qwen4 进入多后端开放生态；Ash 把紧凑机器人 VLA 的真实部署约束公开化。X 抓取状态：exit_9009。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-05.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "multimodal"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-05.html",
+          "label": "Projects",
+          "tags": [
+            "robotics",
+            "edge-ai"
+          ]
+        },
+        {
+          "url": "../news/2026-12-05.html",
+          "label": "Events",
+          "tags": [
+            "qwen4",
+            "inference"
+          ]
+        },
+        {
+          "url": "../models/2026-12-05.html",
+          "label": "Models",
+          "tags": [
+            "moe",
+            "long-context"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-05.html",
+          "label": "Voices",
+          "tags": [
+            "alignment",
+            "evaluation"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "AI Content Radar",
+      "summary": "Molmo 3 开放空间视觉资源；API Health alerts 让 Agent 运行指标可告警。X 抓取状态：x_fetch_no_cache。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-04.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "spatial-vision"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-04.html",
+          "label": "Projects",
+          "tags": [
+            "molmo-3",
+            "grounding"
+          ]
+        },
+        {
+          "url": "../news/2026-12-04.html",
+          "label": "Events",
+          "tags": [
+            "health-alerts",
+            "observability"
+          ]
+        },
+        {
+          "url": "../models/2026-12-04.html",
+          "label": "Models",
+          "tags": [
+            "vlm",
+            "edge-ai"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-04.html",
+          "label": "Voices",
+          "tags": [
+            "alignment",
+            "evaluation"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "AI Content Radar",
+      "summary": "GitHub AI 用量报表新增稳定 user_id；成本与审计脚本应改用表头和稳定身份。X 抓取状态：exit_9009。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-01.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "agent-governance"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-01.html",
+          "label": "Projects",
+          "tags": [
+            "usage-report",
+            "etl"
+          ]
+        },
+        {
+          "url": "../news/2026-12-01.html",
+          "label": "Events",
+          "tags": [
+            "github",
+            "audit"
+          ]
+        },
+        {
+          "url": "../models/2026-12-01.html",
+          "label": "Models",
+          "tags": [
+            "evaluation",
+            "provenance"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-01.html",
+          "label": "Voices",
+          "tags": [
+            "identity",
+            "governance"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "AI Content Radar",
+      "summary": "多 Agent 先定义协作与评测，再扩大规模；同时复核 Copilot 审查计费归属。X 抓取状态：python_runtime_not_found。",
+      "sections": [
+        {
+          "url": "../daily/2026-11-30.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "agent-evaluation"
+          ]
+        },
+        {
+          "url": "../projects/2026-11-30.html",
+          "label": "Projects",
+          "tags": [
+            "agents",
+            "trl"
+          ]
+        },
+        {
+          "url": "../news/2026-11-30.html",
+          "label": "Events",
+          "tags": [
+            "copilot",
+            "billing"
+          ]
+        },
+        {
+          "url": "../models/2026-11-30.html",
+          "label": "Models",
+          "tags": [
+            "evaluation",
+            "systems"
+          ]
+        },
+        {
+          "url": "../voices/2026-11-30.html",
+          "label": "Voices",
+          "tags": [
+            "orchestration",
+            "evidence"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "title": "AI Content Radar",
