@@ -1,11 +1,21 @@
 {
-  "date": "2026-12-04",
-  "title": "AI Content Radar - 2026-12-04",
-  "headline": "把空间感知和可观测性一起纳入 Agent 工程",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-04.html",
+  "date": "2026-12-08",
+  "title": "AI Content Radar - 2026-12-08",
+  "headline": "不以“每天都有大事”替代可验证信号",
+  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-08.html",
   "top_items": [
-    {"url": "https://huggingface.co/blog/allenai/molmo3", "title": "Molmo 3: open spatial vision-language models", "score": 96, "source": "Ai2 / Hugging Face"},
-    {"url": "https://developers.openai.com/api/docs/changelog", "title": "OpenAI API Health alerts", "score": 92, "source": "OpenAI"}
+    {
+      "url": "https://github.com/NVlabs/Sana",
+      "title": "SANA-Video 2.5 code, models and documentation",
+      "score": 92,
+      "source": "NVIDIA SANA GitHub"
+    },
+    {
+      "url": "https://x.com/simonw/status/2130008832923570687",
+      "title": "Citation traceability as a guardrail against hallucination",
+      "score": 78,
+      "source": "Simon Willison / X"
+    }
   ],
-  "x_status": "x_fetch_no_cache"
+  "x_status": "ok"
 }
