@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-06",
-  "title": "AI Content Radar - 2026-12-06",
-  "headline": "把模型能力信号与真实安全边界一起管理",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-06.html",
+  "date": "2026-12-09",
+  "title": "AI Content Radar - 2026-12-09",
+  "headline": "公开数据研究、端侧转写与安全补丁都需要可复查的证据链",
+  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-09.html",
   "top_items": [
     {
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Anthropic and OpenAI joint cryptography statement",
-      "score": 95,
-      "source": "Anthropic / OpenAI"
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "title": "Claude-assisted discovery workflow for a dwarf-planet candidate",
+      "score": 91,
+      "source": "Anthropic research"
     },
     {
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "score": 91,
-      "source": "Anthropic"
+      "url": "https://docs.cohere.com/v2/changelog",
+      "title": "Cohere Transcribe 2 and Nano open-weight ASR release",
+      "score": 86,
+      "source": "Cohere"
     }
   ],
   "x_status": "ok"
