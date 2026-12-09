@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-09",
   "reports": [
+    {
+      "date": "2026-12-09",
+      "title": "AI Content Radar",
+      "summary": "公共数据研究强调独立复核；端侧转写和本地多模态部署应实测；安全事件以厂商补丁指引为准。X 抓取状态：ok。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-09.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "verification"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-09.html",
+          "label": "Projects",
+          "tags": [
+            "asr",
+            "edge"
+          ]
+        },
+        {
+          "url": "../news/2026-12-09.html",
+          "label": "Events",
+          "tags": [
+            "science",
+            "security"
+          ]
+        },
+        {
+          "url": "../models/2026-12-09.html",
+          "label": "Models",
+          "tags": [
+            "multimodal",
+            "local"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-09.html",
+          "label": "Voices",
+          "tags": [
+            "reproducibility",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../x/2026-12-09.html",
+          "label": "X",
+          "tags": [
+            "x",
+            "workflow"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "title": "AI Content Radar",
