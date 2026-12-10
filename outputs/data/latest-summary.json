@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-08",
-  "title": "AI Content Radar - 2026-12-08",
-  "headline": "不以“每天都有大事”替代可验证信号",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-08.html",
+  "date": "2026-12-10",
+  "title": "AI Content Radar - 2026-12-10",
+  "headline": "用可复查的测量与证据链校准 AI 判断",
+  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-10.html",
   "top_items": [
     {
-      "url": "https://github.com/NVlabs/Sana",
-      "title": "SANA-Video 2.5 code, models and documentation",
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "title": "Inference Water and Energy Use",
       "score": 92,
-      "source": "NVIDIA SANA GitHub"
+      "source": "OpenAI technical report"
     },
     {
-      "url": "https://x.com/simonw/status/2130008832923570687",
-      "title": "Citation traceability as a guardrail against hallucination",
-      "score": 78,
-      "source": "Simon Willison / X"
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "score": 90,
+      "source": "Anthropic Alignment Science"
     }
   ],
   "x_status": "ok"
