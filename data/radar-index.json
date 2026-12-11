@@ -1,6 +1,116 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-11",
   "reports": [
+    {
+      "date": "2026-12-11",
+      "title": "AI Content Radar",
+      "summary": "风险判断需与安全资产、端侧部署与可控工作流一起验证。X 抓取状态：ok。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-11.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "risk"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-11.html",
+          "label": "Projects",
+          "tags": [
+            "screening",
+            "docs"
+          ]
+        },
+        {
+          "url": "../news/2026-12-11.html",
+          "label": "Events",
+          "tags": [
+            "risk",
+            "security"
+          ]
+        },
+        {
+          "url": "../models/2026-12-11.html",
+          "label": "Models",
+          "tags": [
+            "edge",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-11.html",
+          "label": "Voices",
+          "tags": [
+            "workflow",
+            "control"
+          ]
+        },
+        {
+          "url": "../x/2026-12-11.html",
+          "label": "X",
+          "tags": [
+            "x",
+            "voices"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "AI Content Radar",
+      "summary": "查询资源核算与预训练数据过滤均需保留范围和口径；研究型 Agent 要审计搜索链路。X 抓取状态：ok。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-10.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "evidence"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-10.html",
+          "label": "Projects",
+          "tags": [
+            "screening",
+            "docs"
+          ]
+        },
+        {
+          "url": "../news/2026-12-10.html",
+          "label": "Events",
+          "tags": [
+            "energy",
+            "alignment"
+          ]
+        },
+        {
+          "url": "../models/2026-12-10.html",
+          "label": "Models",
+          "tags": [
+            "edge",
+            "multimodal"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-10.html",
+          "label": "Voices",
+          "tags": [
+            "search",
+            "audit"
+          ]
+        },
+        {
+          "url": "../x/2026-12-10.html",
+          "label": "X",
+          "tags": [
+            "x",
+            "sources"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "title": "AI Content Radar",
@@ -52,6 +162,61 @@
           "tags": [
             "x",
             "workflow"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "AI Content Radar",
+      "summary": "SANA-Video 2.5 的开源工程链路可复查；当天未见高可信重大新增，X 讨论聚焦引文、代码边界与开放权重安全。X 抓取状态：ok。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-08.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "verification"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-08.html",
+          "label": "Projects",
+          "tags": [
+            "video",
+            "reproducibility"
+          ]
+        },
+        {
+          "url": "../news/2026-12-08.html",
+          "label": "Events",
+          "tags": [
+            "evidence",
+            "watchlist"
+          ]
+        },
+        {
+          "url": "../models/2026-12-08.html",
+          "label": "Models",
+          "tags": [
+            "video",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-08.html",
+          "label": "Voices",
+          "tags": [
+            "citations",
+            "software-design"
+          ]
+        },
+        {
+          "url": "../x/2026-12-08.html",
+          "label": "X",
+          "tags": [
+            "x",
+            "safety"
           ]
         }
       ]
