@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-09",
-  "title": "AI Content Radar - 2026-12-09",
-  "headline": "公开数据研究、端侧转写与安全补丁都需要可复查的证据链",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-09.html",
+  "date": "2026-12-11",
+  "title": "AI Content Radar - 2026-12-11",
+  "headline": "把风险判断、部署验证与可控工作流放在同一条证据链上",
+  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-11.html",
   "top_items": [
     {
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "title": "Claude-assisted discovery workflow for a dwarf-planet candidate",
-      "score": 91,
-      "source": "Anthropic research"
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "title": "Responsible Scaling Policy risk update",
+      "score": 92,
+      "source": "Anthropic"
     },
     {
-      "url": "https://docs.cohere.com/v2/changelog",
-      "title": "Cohere Transcribe 2 and Nano open-weight ASR release",
-      "score": 86,
-      "source": "Cohere"
+      "url": "https://community.openai.com/c/announcements/6",
+      "title": "API credits announcement",
+      "score": 80,
+      "source": "OpenAI Developer Community"
     }
   ],
   "x_status": "ok"
