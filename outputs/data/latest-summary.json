@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-10",
-  "title": "AI Content Radar - 2026-12-10",
-  "headline": "用可复查的测量与证据链校准 AI 判断",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-10.html",
+  "date": "2026-12-14",
+  "title": "AI Content Radar - 2026-12-14",
+  "headline": "把新模型的能力叙述拆成可验收的任务与安全边界",
+  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-14.html",
   "top_items": [
     {
-      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
-      "title": "Inference Water and Energy Use",
-      "score": 92,
-      "source": "OpenAI technical report"
+      "url": "https://community.openai.com/c/announcements/6",
+      "title": "GPT-6.3 Astra developer announcement",
+      "score": 91,
+      "source": "OpenAI Developer Community"
     },
     {
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "score": 90,
-      "source": "Anthropic Alignment Science"
+      "url": "https://openai.com/news/?display=list",
+      "title": "GPT-6.3 Astra product release and system card entry",
+      "score": 89,
+      "source": "OpenAI"
     }
   ],
-  "x_status": "ok"
+  "x_status": "ok_no_candidates"
 }
