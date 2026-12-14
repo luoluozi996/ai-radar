@@ -1,6 +1,53 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "reports": [
+    {
+      "date": "2026-12-14",
+      "title": "AI Content Radar",
+      "summary": "GPT-6.3 Astra 的官方发布进入评估包；项目与观点栏目因证据不足留白。X 抓取状态：ok（0 条候选）。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-12-14.html",
+          "tags": [
+            "daily",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-12-14.html",
+          "tags": [
+            "tools",
+            "evidence"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-12-14.html",
+          "tags": [
+            "gpt-6-3",
+            "release"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-12-14.html",
+          "tags": [
+            "multimodal",
+            "safety"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-12-14.html",
+          "tags": [
+            "evidence",
+            "discussion"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "title": "AI Content Radar",
