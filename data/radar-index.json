@@ -1,6 +1,53 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-15",
   "reports": [
+    {
+      "date": "2026-12-15",
+      "title": "AI Content Radar",
+      "summary": "近 24 小时未收录可公开推荐的新信号。X 抓取状态：ok_zero_posts_http_402。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-15.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "evidence"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-15.html",
+          "label": "Projects",
+          "tags": [
+            "tools",
+            "evidence"
+          ]
+        },
+        {
+          "url": "../news/2026-12-15.html",
+          "label": "Events",
+          "tags": [
+            "events",
+            "verified"
+          ]
+        },
+        {
+          "url": "../models/2026-12-15.html",
+          "label": "Models",
+          "tags": [
+            "models",
+            "research"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-15.html",
+          "label": "Voices",
+          "tags": [
+            "voices",
+            "evidence"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "title": "AI Content Radar",
