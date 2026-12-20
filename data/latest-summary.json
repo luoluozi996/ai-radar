@@ -1,8 +1,13 @@
 {
-  "date": "2026-12-15",
-  "title": "AI Content Radar - 2026-12-15",
-  "headline": "没有可验证新信号，也是一条有效结论",
-  "report_url": "https://luoluozi996.github.io/ai-radar/daily/2026-12-15.html",
-  "top_items": [],
-  "x_status": "ok_zero_posts_http_402"
+  "date": "2026-12-20",
+  "headline": "把实时能力与可控边界放在同一张评估表",
+  "summary": "GPT-Live-1.2 的实时音视频能力与 Anthropic 研发用途防护是本期主要可验证信号。",
+  "links": {
+    "daily": "https://luoluozi996.github.io/ai-radar/daily/2026-12-20.html",
+    "projects": "https://luoluozi996.github.io/ai-radar/projects/2026-12-20.html",
+    "news": "https://luoluozi996.github.io/ai-radar/news/2026-12-20.html",
+    "models": "https://luoluozi996.github.io/ai-radar/models/2026-12-20.html",
+    "voices": "https://luoluozi996.github.io/ai-radar/voices/2026-12-20.html"
+  },
+  "x_status": "ok_zero_posts_10_http_402"
 }
