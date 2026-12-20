@@ -1,13 +1,60 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-20",
   "reports": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-20",
+      "title": "AI Content Radar",
+      "summary": "实时音视频能力与研发用途防护成为本期可验证信号；X 抓取 0 条候选。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-20.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "realtime"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-20.html",
+          "label": "Projects",
+          "tags": [
+            "tools",
+            "github"
+          ]
+        },
+        {
+          "url": "../news/2026-12-20.html",
+          "label": "Events",
+          "tags": [
+            "official",
+            "safety"
+          ]
+        },
+        {
+          "url": "../models/2026-12-20.html",
+          "label": "Models",
+          "tags": [
+            "multimodal",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-20.html",
+          "label": "Voices",
+          "tags": [
+            "evidence",
+            "x-limited"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
       "title": "AI Content Radar",
       "summary": "近 24 小时未收录可公开推荐的新信号。X 抓取状态：ok_zero_posts_http_402。",
       "sections": [
         {
-          "url": "../daily/2026-12-15.html",
+          "url": "../daily/2026-12-18.html",
           "label": "Daily",
           "tags": [
             "daily",
@@ -15,7 +62,7 @@
           ]
         },
         {
-          "url": "../projects/2026-12-15.html",
+          "url": "../projects/2026-12-18.html",
           "label": "Projects",
           "tags": [
             "tools",
@@ -23,7 +70,7 @@
           ]
         },
         {
-          "url": "../news/2026-12-15.html",
+          "url": "../news/2026-12-18.html",
           "label": "Events",
           "tags": [
             "events",
@@ -31,7 +78,7 @@
           ]
         },
         {
-          "url": "../models/2026-12-15.html",
+          "url": "../models/2026-12-18.html",
           "label": "Models",
           "tags": [
             "models",
@@ -39,11 +86,58 @@
           ]
         },
         {
-          "url": "../voices/2026-12-15.html",
+          "url": "../voices/2026-12-18.html",
           "label": "Voices",
           "tags": [
             "voices",
             "evidence"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "AI Content Radar",
+      "summary": "GPT-6.3 Astra 的官方发布进入评估包；项目与观点栏目因证据不足留白。X 抓取状态：ok（0 条候选）。",
+      "sections": [
+        {
+          "label": "Daily",
+          "url": "../daily/2026-12-14.html",
+          "tags": [
+            "daily",
+            "evaluation"
+          ]
+        },
+        {
+          "label": "Projects",
+          "url": "../projects/2026-12-14.html",
+          "tags": [
+            "tools",
+            "evidence"
+          ]
+        },
+        {
+          "label": "Events",
+          "url": "../news/2026-12-14.html",
+          "tags": [
+            "gpt-6-3",
+            "release"
+          ]
+        },
+        {
+          "label": "Models",
+          "url": "../models/2026-12-14.html",
+          "tags": [
+            "multimodal",
+            "safety"
+          ]
+        },
+        {
+          "label": "Voices",
+          "url": "../voices/2026-12-14.html",
+          "tags": [
+            "evidence",
+            "discussion"
           ]
         }
       ]
@@ -2336,6 +2430,149 @@
           "tags": [
             "overview",
             "daily"
+          ]
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "date": "2026-12-20",
+      "title": "AI Content Radar",
+      "summary": "实时音视频能力与研发用途防护成为本期可验证信号；X 抓取 0 条候选。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-20.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "realtime"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-20.html",
+          "label": "Projects",
+          "tags": [
+            "tools",
+            "github"
+          ]
+        },
+        {
+          "url": "../news/2026-12-20.html",
+          "label": "Events",
+          "tags": [
+            "official",
+            "safety"
+          ]
+        },
+        {
+          "url": "../models/2026-12-20.html",
+          "label": "Models",
+          "tags": [
+            "multimodal",
+            "evaluation"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-20.html",
+          "label": "Voices",
+          "tags": [
+            "evidence",
+            "x-limited"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "AI Content Radar",
+      "summary": "近 24 小时未收录可公开推荐的新信号。X 抓取状态：ok_zero_posts_http_402。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-18.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "evidence"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-18.html",
+          "label": "Projects",
+          "tags": [
+            "tools",
+            "evidence"
+          ]
+        },
+        {
+          "url": "../news/2026-12-18.html",
+          "label": "Events",
+          "tags": [
+            "events",
+            "verified"
+          ]
+        },
+        {
+          "url": "../models/2026-12-18.html",
+          "label": "Models",
+          "tags": [
+            "models",
+            "research"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-18.html",
+          "label": "Voices",
+          "tags": [
+            "voices",
+            "evidence"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AI Content Radar",
+      "summary": "近 24 小时未收录可公开推荐的新信号。X 抓取状态：ok_zero_posts_http_402。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-15.html",
+          "label": "Daily",
+          "tags": [
+            "daily",
+            "evidence"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-15.html",
+          "label": "Projects",
+          "tags": [
+            "tools",
+            "evidence"
+          ]
+        },
+        {
+          "url": "../news/2026-12-15.html",
+          "label": "Events",
+          "tags": [
+            "events",
+            "verified"
+          ]
+        },
+        {
+          "url": "../models/2026-12-15.html",
+          "label": "Models",
+          "tags": [
+            "models",
+            "research"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-15.html",
+          "label": "Voices",
+          "tags": [
+            "voices",
+            "evidence"
           ]
         }
       ]
