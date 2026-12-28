@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-20",
-  "headline": "把实时能力与可控边界放在同一张评估表",
-  "summary": "GPT-Live-1.2 的实时音视频能力与 Anthropic 研发用途防护是本期主要可验证信号。",
+  "date": "2026-12-28",
+  "headline": "低资源部署与 Agent 权限边界",
+  "summary": "模型压缩、Agent 支付权限与芯片出口管制构成本期信号。",
   "links": {
-    "daily": "https://luoluozi996.github.io/ai-radar/daily/2026-12-20.html",
-    "projects": "https://luoluozi996.github.io/ai-radar/projects/2026-12-20.html",
-    "news": "https://luoluozi996.github.io/ai-radar/news/2026-12-20.html",
-    "models": "https://luoluozi996.github.io/ai-radar/models/2026-12-20.html",
-    "voices": "https://luoluozi996.github.io/ai-radar/voices/2026-12-20.html"
+    "daily": "https://luoluozi996.github.io/ai-radar/daily/2026-12-28.html",
+    "projects": "https://luoluozi996.github.io/ai-radar/projects/2026-12-28.html",
+    "news": "https://luoluozi996.github.io/ai-radar/news/2026-12-28.html",
+    "models": "https://luoluozi996.github.io/ai-radar/models/2026-12-28.html",
+    "voices": "https://luoluozi996.github.io/ai-radar/voices/2026-12-28.html"
   },
   "x_status": "ok_zero_posts_10_http_402"
 }
