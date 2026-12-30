@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-30",
   "reports": [
+    {
+      "date": "2026-12-30",
+      "title": "AI Content Radar",
+      "summary": "MiniCPM-o 开放权重、全双工语音研究与 AI 治理动态。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-30.html",
+          "label": "Daily",
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-30.html",
+          "label": "Projects",
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "url": "../news/2026-12-30.html",
+          "label": "Events",
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "url": "../models/2026-12-30.html",
+          "label": "Models",
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-30.html",
+          "label": "Voices",
+          "tags": [
+            "daily"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "title": "AI Content Radar",
@@ -2478,6 +2520,48 @@
     }
   ],
   "entries": [
+    {
+      "date": "2026-12-30",
+      "title": "AI Content Radar",
+      "summary": "MiniCPM-o 开放权重、全双工语音研究与 AI 治理动态。",
+      "sections": [
+        {
+          "url": "../daily/2026-12-30.html",
+          "label": "Daily",
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "url": "../projects/2026-12-30.html",
+          "label": "Projects",
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "url": "../news/2026-12-30.html",
+          "label": "Events",
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "url": "../models/2026-12-30.html",
+          "label": "Models",
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "url": "../voices/2026-12-30.html",
+          "label": "Voices",
+          "tags": [
+            "daily"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "title": "AI Content Radar",
